@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.gno-home/
+../.gno-home/
+.env
+.env.*
+*.log
