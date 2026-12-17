@@ -8,10 +8,11 @@ Patrons lock real `ugnot` into a realm, builders claim and submit proof, patrons
 
 | Asset | URL |
 | --- | --- |
-| Realm (gnoweb) | `https://onyx.testnets.gno.land/r/g1jsam9sv0pf5lmv87p2ysaluj3g8f6fpca804lh/tavernescrow` |
-| Reputation path | `…/tavernescrow:reputation` |
+| Realm (gnoweb) | https://onyx.testnets.gno.land/r/g1jsam9sv0pf5lmv87p2ysaluj3g8f6fpca804lh/tavernescrow/v1 |
+| Reputation path | `…/tavernescrow/v1:reputation` |
 | Pure package | `gno.land/p/g1jsam9sv0pf5lmv87p2ysaluj3g8f6fpca804lh/tavernkit` |
-| Console | `https://tavernescrow.admin-null0.workers.dev` |
+| Console | https://tavernescrow.admin-null0.workers.dev |
+| On-chain proof | [`PROOF.md`](./PROOF.md) (addpkg + Create/Claim/Submit/Approve tx hashes) |
 
 ## Architecture
 

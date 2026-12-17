@@ -2,8 +2,8 @@ import { marked } from 'marked'
 import './styles.css'
 
 const RPC = 'https://rpc.onyx.testnets.gno.land'
-const PKG = 'gno.land/r/g1jsam9sv0pf5lmv87p2ysaluj3g8f6fpca804lh/tavernescrow'
-const GNOWEB = `https://onyx.testnets.gno.land/r/g1jsam9sv0pf5lmv87p2ysaluj3g8f6fpca804lh/tavernescrow`
+const PKG = 'gno.land/r/g1jsam9sv0pf5lmv87p2ysaluj3g8f6fpca804lh/tavernescrow/v1'
+const GNOWEB = `https://onyx.testnets.gno.land/r/g1jsam9sv0pf5lmv87p2ysaluj3g8f6fpca804lh/tavernescrow/v1`
 
 const app = document.querySelector('#app')
 

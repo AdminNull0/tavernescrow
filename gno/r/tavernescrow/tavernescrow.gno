@@ -68,11 +68,11 @@ func bumpRep(builder address, delta int64) {
 		return
 	}
 	key := builder.String()
-	cur := int64(0)
+	score := int64(0)
 	if reputation.Has(key) {
-		cur = reputation.Get(key).(int64)
+		score = reputation.Get(key).(int64)
 	}
-	reputation.Set(key, cur+delta)
+	reputation.Set(key, score+delta)
 }
 
 // CreateQuest locks OriginSend ugnot as a bounty. Optional arbiter + deadline height.
